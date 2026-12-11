@@ -41,9 +41,10 @@ describe('App', () => {
     expect(screen.getByRole('link', { name: /Source code/ })).toHaveAttribute('href', 'https://github.com/utku-fe/job-tracker')
   })
 
-  it('hides contact links that are not filled in', () => {
+  it('shows email, LinkedIn and GitHub contact links', () => {
     render(<App />)
-    expect(screen.queryByRole('link', { name: /LinkedIn/ })).not.toBeInTheDocument()
+    expect(screen.getByRole('link', { name: /Email/ })).toHaveAttribute('href', 'mailto:tekinnihatutku@gmail.com')
+    expect(screen.getByRole('link', { name: /LinkedIn/ })).toHaveAttribute('href', 'https://www.linkedin.com/in/utkutekin/')
     expect(screen.getAllByRole('link', { name: /GitHub/ }).length).toBeGreaterThan(0)
   })
 })

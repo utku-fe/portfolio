@@ -3,8 +3,8 @@ export const profile = {
   name: 'Utku Nihat Tekin',
   photo: '/avatar.jpg',
   github: 'https://github.com/utku-fe',
-  linkedin: '', // e.g. https://www.linkedin.com/in/your-name
-  email: '', // e.g. you@example.com
+  linkedin: 'https://www.linkedin.com/in/utkutekin/',
+  email: 'tekinnihatutku@gmail.com',
 }
 
 export const projects = [
