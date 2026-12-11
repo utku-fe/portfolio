@@ -19,6 +19,35 @@ const primaryBtn =
 const secondaryBtn =
   'inline-flex items-center gap-2 rounded-lg border border-slate-300 px-5 py-2.5 text-sm font-medium hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800'
 
+/** Icon links under the hero buttons, so contact details are visible without scrolling. */
+function SocialLinks() {
+  const { t } = useI18n()
+  const links = [
+    { href: profile.github, label: 'GitHub', icon: <GitHubIcon /> },
+    profile.linkedin && { href: profile.linkedin, label: 'LinkedIn', icon: <LinkedInIcon /> },
+    profile.email && { href: `mailto:${profile.email}`, label: t.contact.email, icon: <MailIcon /> },
+  ].filter((l) => !!l)
+
+  return (
+    <ul className="mt-6 flex justify-center gap-2 md:justify-start">
+      {links.map((l) => (
+        <li key={l.label}>
+          <a
+            href={l.href}
+            target={l.href.startsWith('mailto:') ? undefined : '_blank'}
+            rel="noreferrer"
+            aria-label={l.label}
+            title={l.label}
+            className="inline-flex size-10 items-center justify-center rounded-lg text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white"
+          >
+            {l.icon}
+          </a>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
 export function Hero() {
   const { t } = useI18n()
   return (
@@ -42,6 +71,7 @@ export function Hero() {
             {t.hero.secondary}
           </a>
         </div>
+        <SocialLinks />
       </div>
       <img
         src={profile.photo}
