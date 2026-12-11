@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/utku-fe/portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/utku-fe/portfolio/actions/workflows/ci.yml)
 
-**Live:** _add your Vercel link here_
+**Live:** [utkutekin.dev](https://utkutekin.dev)
 
 My personal site: who I am, what I build and how to reach me. Bilingual (English / Türkçe) with light and dark themes.
 
