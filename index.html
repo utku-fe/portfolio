@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Utku Nihat Tekin · Frontend Developer</title>
+    <meta name="description" content="Frontend developer building accessible, well-tested web apps with React and TypeScript." />
+    <meta property="og:title" content="Utku Nihat Tekin · Frontend Developer" />
+    <meta property="og:description" content="Frontend developer building accessible, well-tested web apps with React and TypeScript." />
+    <meta property="og:image" content="/avatar.jpg" />
+    <meta property="og:type" content="website" />
+    <script>
+      // Apply saved theme and language before first paint, so nothing flashes.
+      try {
+        const theme = localStorage.getItem('theme')
+        const dark = theme ? theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches
+        document.documentElement.classList.toggle('dark', dark)
+        const lang = localStorage.getItem('lang') || (navigator.language.startsWith('tr') ? 'tr' : 'en')
+        document.documentElement.lang = lang
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
